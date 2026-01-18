@@ -1,0 +1,210 @@
+/* =========================
+   GLOBAL CODE VIEW LAYOUT
+   ========================= */
+
+/* Main editor background */
+.code-view-container {
+  height: 100vh;
+  width: 100%;
+  background: #f9fafb;
+  display: flex;
+  flex-direction: column;
+}
+
+/* =========================
+   TOP BAR (CodeTopBar)
+   ========================= */
+
+.code-top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 20px;
+  border-bottom: 1px solid #e5e7eb;
+  background-color: #ffffff;
+  flex-shrink: 0;
+}
+
+.code-top-bar h2 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #111827;
+}
+
+/* Button group */
+.code-top-bar-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Generic buttons */
+.code-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  background-color: #ffffff;
+  color: #111827;
+  cursor: pointer;
+  transition: all 0.15s ease-in-out;
+}
+
+.code-btn:hover {
+  background-color: #f3f4f6;
+}
+
+/* Active language button */
+.code-btn.active {
+  background-color: #2563eb;
+  border-color: #2563eb;
+  color: #ffffff;
+}
+
+/* =========================
+   EDITOR AREA
+   ========================= */
+
+/* Root editor container */
+.editor-root {
+  flex: 1;
+  display: flex;
+  padding: 12px;
+  overflow: hidden;
+}
+
+/* Monaco outer wrapper */
+.monaco-editor-wrapper {
+  flex: 1;
+  width: 100%;
+  height: 100%;
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+/* Monaco container (if used internally) */
+.monaco-container {
+  height: 100%;
+  width: 100%;
+}
+/* ===== MONACO HEIGHT FIX ===== */
+.monaco-editor,
+.monaco-editor-background,
+.monaco-editor .overflow-guard {
+  height: 100% !important;
+}
+
+.monaco-scrollable-element {
+  max-height: none !important;
+}
+/* =========================
+   MONACO EDITOR FIXES
+   ========================= */
+
+.monaco-editor,
+.monaco-editor-background,
+.monaco-editor .inputarea.ime-input {
+  font-family: "Fira Code", "JetBrains Mono", monospace;
+}
+
+/* Scrollbar polish */
+.monaco-editor .scrollbar .slider {
+  border-radius: 6px;
+}
+
+/* Prevent layout overflow */
+.monaco-editor,
+.monaco-editor-background {
+  height: 100% !important;
+}
+
+/* =========================
+   TOP BAR LAYOUT (IMAGE MATCH)
+   ========================= */
+
+.code-top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 16px 20px;
+  border-bottom: 1px solid #e5e7eb;
+  background-color: #ffffff;
+}
+
+.code-top-bar-left {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.code-top-bar h2 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #111827;
+}
+
+/* Button row */
+.code-top-bar-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Buttons with icons */
+.code-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  background-color: #ffffff;
+  color: #111827;
+  cursor: pointer;
+  transition: all 0.15s ease-in-out;
+}
+
+.code-btn:hover {
+  background-color: #f3f4f6;
+}
+
+/* Active language */
+.code-btn.active {
+  background-color: #2563eb;
+  border-color: #2563eb;
+  color: #ffffff;
+}
+
+/* editor.css */
+
+/* Wrapper must allow Monaco to grow */
+.editor-wrapper {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+/* Monaco container must scroll */
+.monaco-container {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+}
+
+/* Monaco internal fixes */
+.monaco-editor,
+.monaco-editor-background,
+.monaco-editor .overflow-guard {
+  height: 100% !important;
+}
+.monaco-scrollable-element {
+  max-height: none !important;
+}
